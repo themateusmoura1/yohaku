@@ -1,0 +1,44 @@
+{
+  "expo": {
+    "name": "Yohaku",
+    "slug": "yohaku-next",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "yohaku",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "plugins": [
+      "expo-router",
+      [
+        "expo-audio",
+        {
+          "microphonePermission": "Allow Yohaku to record the answer you choose to speak."
+        }
+      ],
+      "expo-secure-store",
+      "expo-local-authentication",
+      "expo-font",
+      "expo-asset"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.yohaku.next"
+    },
+    "android": {
+      "package": "com.yohaku.next",
+      "edgeToEdgeEnabled": true,
+      "predictiveBackGestureEnabled": true
+    },
+    "web": {
+      "bundler": "metro"
+    },
+    "experiments": {
+      "typedRoutes": true
+    },
+    "extra": {
+      "router": {
+        "origin": false
+      }
+    }
+  }
+}
